@@ -1,0 +1,22 @@
+# Data files (too large for git)
+train.csv
+test.csv
+targets.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# CatBoost training artifacts
+catboost_info/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug/temp files
+errors.txt
+cells.txt
